@@ -1,0 +1,20 @@
+{
+  "name": "frozen_flask",
+  "package": "Frozen-Flask",
+  "version": "1.0.0",
+  "title": "مكتبة frozen_flask للغة APL",
+  "description": "مكتبة flask_frozen للغة APL. كلمات عربية للغة APL تلف حزمة flask_frozen.",
+  "entry": "frozen_flask_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Frozen-Flask"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "frozen_flask"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-frozen_flask"
+}
