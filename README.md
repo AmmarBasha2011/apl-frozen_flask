@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة frozen_flask للغة APL
 
 مكتبة flask_frozen للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_frozen`.
